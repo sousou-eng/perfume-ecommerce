@@ -1,0 +1,70 @@
+.footer{background:var(--char)}
+
+/* Social Banner — appears above newsletter */
+.f-social-banner{background:var(--char-2);border-bottom:1px solid rgba(201,169,110,.1);padding:2.5rem 0}
+.f-social-inner{display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.f-social-title{font-family:var(--font-d);font-size:1.4rem;font-weight:400;color:var(--ivory);margin:.4rem 0 .3rem}
+.f-social-sub{font-family:var(--font-b);font-size:.78rem;color:rgba(250,248,244,.35);margin:0}
+.f-social-links{display:flex;gap:12px;flex-wrap:wrap}
+.f-social-btn{display:flex;align-items:center;gap:12px;padding:.875rem 1.5rem;border:1.5px solid rgba(201,169,110,.2);background:transparent;color:var(--ivory);text-decoration:none;transition:all .28s var(--ease);min-width:200px}
+.f-social-btn:hover{border-color:var(--gold);background:rgba(201,169,110,.08)}
+.f-social-btn-icon{color:var(--gold);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.f-social-btn-text{display:flex;flex-direction:column;gap:2px}
+.f-social-btn-label{font-family:var(--font-b);font-size:.65rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.f-social-btn-handle{font-family:var(--font-b);font-size:.8rem;color:rgba(250,248,244,.55)}
+
+/* Newsletter */
+.f-news{background:var(--gold);padding:2.5rem 0}
+.f-news-inner{display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.f-news-title{font-family:var(--font-d);font-size:1.5rem;font-weight:400;color:var(--char);margin-bottom:3px}
+.f-news-sub{font-family:var(--font-b);font-size:.78rem;color:rgba(24,20,16,.6)}
+.f-news-form{display:flex}
+.f-news-form input{padding:.75rem 1rem;border:none;font-family:var(--font-b);font-size:.85rem;background:var(--char);color:var(--ivory);min-width:260px}
+.f-news-form input::placeholder{color:rgba(250,248,244,.3)}
+.f-news-form input:focus{outline:none}
+.f-news-form button{padding:.75rem 1.5rem;background:var(--char-3);color:var(--gold);border:none;font-family:var(--font-b);font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:background .22s}
+.f-news-form button:hover{background:var(--char-2)}
+.f-news-ok{font-family:var(--font-d);font-style:italic;font-size:1.05rem;color:var(--char)}
+
+/* Main */
+.f-main{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3.5rem;padding-top:3.5rem;padding-bottom:3.5rem;border-bottom:1px solid rgba(201,169,110,.06)}
+.f-logo{font-family:var(--font-d);font-size:1.7rem;font-weight:300;letter-spacing:.2em;text-transform:uppercase;color:var(--ivory);margin-bottom:.875rem}
+.f-logo span{color:var(--gold);font-style:italic;font-weight:600}
+.f-tagline{font-family:var(--font-b);font-size:.78rem;color:rgba(250,248,244,.3);line-height:1.85;max-width:270px;margin-bottom:1.25rem}
+
+/* Social icons in footer brand column */
+.f-socials{display:flex;gap:8px;margin-bottom:.875rem}
+.f-soc{width:36px;height:36px;border:1px solid rgba(201,169,110,.18);display:flex;align-items:center;justify-content:center;color:rgba(250,248,244,.3);text-decoration:none;transition:all .22s;border-radius:0}
+.f-soc:hover{border-color:var(--gold);color:var(--gold);background:rgba(201,169,110,.08)}
+
+.f-certs{display:flex;gap:.875rem;font-family:var(--font-b);font-size:.72rem;color:rgba(250,248,244,.22)}
+.f-col-title{font-family:var(--font-b);font-size:.58rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem;padding-bottom:.75rem;border-bottom:1px solid rgba(201,169,110,.1)}
+.f-links{list-style:none}
+.f-links li{margin-bottom:.5rem}
+.f-links a{font-family:var(--font-b);font-size:.8rem;color:rgba(250,248,244,.35);text-decoration:none;transition:color .2s}
+.f-links a:hover{color:var(--gold)}
+
+/* Payment */
+.f-pay{padding:1.1rem 0;border-bottom:1px solid rgba(201,169,110,.06)}
+.f-pay-inner{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.f-pay-lbl{font-family:var(--font-b);font-size:.68rem;color:rgba(250,248,244,.25);letter-spacing:.05em}
+.f-pay-icons{display:flex;gap:5px}
+.f-pay-ic{padding:3px 7px;border:1px solid rgba(201,169,110,.12);font-family:var(--font-b);font-size:.62rem;font-weight:700;color:rgba(250,248,244,.22)}
+
+/* Bottom */
+.f-bottom{padding:1.1rem 0}
+.f-bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-family:var(--font-b);font-size:.7rem;color:rgba(250,248,244,.18);letter-spacing:.03em}
+.f-legal{display:flex;gap:1.5rem}
+.f-legal a{color:rgba(250,248,244,.18);text-decoration:none;transition:color .2s}
+.f-legal a:hover{color:var(--gold)}
+
+@media(max-width:1024px){.f-main{grid-template-columns:1fr 1fr;gap:2rem}.f-brand{grid-column:1/-1}}
+@media(max-width:768px){
+  .f-main{grid-template-columns:1fr}
+  .f-news-form{flex-direction:column}
+  .f-news-form input{min-width:auto}
+  .f-news-inner{flex-direction:column}
+  .f-social-inner{flex-direction:column;align-items:flex-start}
+  .f-social-links{flex-direction:column;width:100%}
+  .f-social-btn{min-width:auto;width:100%}
+}
